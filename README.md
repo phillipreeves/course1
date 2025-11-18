@@ -1,2 +1,2 @@
 # course1
-For Git Course
+For Git Course (number1)
